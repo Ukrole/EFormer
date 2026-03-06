@@ -1,0 +1,1 @@
+bash ./scripts/long_term_forecast/HK_single/EFormer.sh
